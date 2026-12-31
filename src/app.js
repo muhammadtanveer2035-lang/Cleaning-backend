@@ -13,6 +13,10 @@ app.use(cors({
     credentials: true
 }));
 
+app.get("/",(req,res)=>{
+    return res.send("Hello world")
+})
+
 
 app.use('/admin', require('../src/routes/owner.router'));
 app.use('/adminPanel', require('./routes/admin-Panel.router'));
